@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fines Gueules — épicerie fine à Charleville-Mézières</title>
+<meta name="description" content="Fines Gueules, épicerie fine au 10 rue Pierre Gillet à Charleville-Mézières : produits d'artisans français, plateaux apéritifs sur commande et coffrets cadeaux sur mesure. Du mardi au samedi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Instrument+Sans:ital,wght@0,400..600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#FFFBF5; --creme-2:#F7F0E6; --lin:#EADFD3;
+  --sauge:#B4BA8F; --sauge-vl:#EEF0E4; --vert:#66865B; --vert-f:#4B6742;
+  --terre:#C46F3C; --brun:#583C23;
+  --encre:#2F2D2A; --encre-2:#5A564F; --encre-3:#8A857C;
+  --max:1200px; --r:6px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0; background:var(--creme); color:var(--encre);
+  font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased}
+img{max-width:100%; height:auto; display:block}
+a{color:var(--vert-f)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif; font-weight:400; line-height:1.1; margin:0; letter-spacing:-.005em}
+h1 em,h2 em{font-style:italic; color:var(--vert)}
+.wrap{max-width:var(--max); margin:0 auto; padding:0 24px}
+.eyebrow{font-size:12px; font-weight:600; letter-spacing:.22em; text-transform:uppercase; color:var(--vert);
+  display:flex; align-items:center; gap:14px; margin:0 0 18px}
+.eyebrow::after{content:""; height:1px; width:56px; background:var(--sauge)}
+h2.big{font-size:clamp(31px,4vw,46px)}
+.p{color:var(--encre-2); max-width:38em}
+
+/* en-tete */
+.top{position:sticky; top:0; z-index:50; background:rgba(255,251,245,.94); backdrop-filter:blur(8px); border-bottom:1px solid var(--lin)}
+.top .wrap{display:flex; align-items:center; gap:26px; min-height:72px}
+.brand{text-decoration:none; color:var(--encre); white-space:nowrap; line-height:1}
+.brand b{display:block; font-family:Fraunces,serif; font-weight:500; font-size:25px; letter-spacing:.01em}
+.brand small{display:block; font-size:10.5px; letter-spacing:.3em; text-transform:uppercase; color:var(--vert); margin-top:5px}
+.top nav{margin-left:auto; display:flex; gap:26px}
+.top nav a{color:var(--encre-2); text-decoration:none; font-size:15px}
+.top nav a:hover{color:var(--vert-f)}
+.top .tel{background:var(--vert-f); color:#fff; text-decoration:none; border-radius:999px; padding:10px 18px; font-size:14.5px; font-weight:600; white-space:nowrap}
+.top .tel:hover{background:var(--encre)}
+
+/* accueil */
+.hero{padding:64px 0 72px}
+.hero .wrap{display:grid; grid-template-columns:1.08fr .92fr; gap:60px; align-items:center}
+.hero h1{font-size:clamp(44px,6vw,76px); font-weight:350}
+.lede{font-size:19px; color:var(--encre-2); margin:26px 0 0; max-width:31em}
+.btns{display:flex; gap:12px; flex-wrap:wrap; margin-top:32px}
+.btn{display:inline-block; text-decoration:none; border-radius:999px; padding:14px 26px; font-size:15px; font-weight:600}
+.btn-p{background:var(--vert-f); color:#fff}
+.btn-p:hover{background:var(--encre)}
+.btn-s{color:var(--encre); border:1px solid var(--sauge)}
+.btn-s:hover{border-color:var(--vert-f)}
+.chips{display:flex; gap:9px; flex-wrap:wrap; margin-top:30px}
+.chip{font-size:13.5px; color:var(--encre-2); background:var(--creme-2); border:1px solid var(--lin); border-radius:999px; padding:6px 14px}
+.chip b{color:var(--encre); font-weight:600}
+.heroimg{position:relative; max-width:480px; margin-left:auto}
+.heroimg::before{content:""; position:absolute; inset:22px -22px -22px 22px; background:var(--sauge); border-radius:var(--r); z-index:-1}
+.heroimg img{width:100%; aspect-ratio:3/4; object-fit:cover; border-radius:var(--r)}
+.hero{position:relative; z-index:0}
+
+/* bienvenue */
+.bienvenue{padding:84px 0; background:var(--creme-2); border-top:1px solid var(--lin); border-bottom:1px solid var(--lin)}
+.bienvenue .wrap{display:grid; grid-template-columns:.85fr 1.15fr; gap:64px; align-items:center}
+.bienvenue img{width:100%; max-width:440px; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r)}
+.bienvenue h2 + .p{margin-top:20px}
+.duo{margin:30px 0 0; padding:24px 28px; background:var(--creme); border-left:3px solid var(--sauge); border-radius:0 var(--r) var(--r) 0}
+.duo p{margin:0; font-family:Fraunces,serif; font-size:23px; line-height:1.35; font-style:italic; color:var(--encre)}
+.duo span{display:block; margin-top:12px; font-size:14px; color:var(--encre-3); letter-spacing:.02em}
+.mission{margin-top:24px}
+
+/* escales */
+.escales{padding:88px 0}
+.escales .head{display:grid; grid-template-columns:1.2fr .8fr; gap:48px; align-items:end}
+.escales .head img{width:100%; max-width:330px; aspect-ratio:1/1; object-fit:cover; border-radius:50%; margin-left:auto}
+.cards{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:46px}
+.card{background:#fff; border:1px solid var(--lin); border-radius:var(--r); padding:28px 26px 24px}
+.card h3{font-size:27px; margin:0 0 4px}
+.card .sub{margin:0 0 16px; font-size:14px; color:var(--terre); font-weight:600; letter-spacing:.04em}
+.card ul{list-style:none; margin:0; padding:0}
+.card li{padding:10px 0; border-top:1px solid var(--creme-2); font-size:15px; color:var(--encre-2); line-height:1.45}
+.card li b{display:block; color:var(--encre); font-weight:600; font-size:15.5px}
+
+/* plateaux */
+.plateaux{padding:88px 0; background:var(--sauge-vl)}
+.photos3{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:42px}
+.photos3 figure{margin:0}
+.photos3 img{width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:var(--r)}
+.cap{margin:10px 0 0; font-size:14px; color:var(--encre-3)}
+.fh{margin:38px 0 0; font-size:28px}
+.formules{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:18px}
+.f{background:var(--creme); border:1px solid #DCE0CB; border-radius:var(--r); padding:26px}
+.f h3{font-size:26px}
+.f .prix{margin:10px 0 0; font-family:Fraunces,serif; font-size:34px; color:var(--vert-f); line-height:1}
+.f .prix small{font-family:"Instrument Sans",sans-serif; font-size:14px; color:var(--encre-2); margin-left:6px}
+.f p.compo{margin:14px 0 0; font-size:15px; color:var(--encre-2)}
+.besoins{display:grid; grid-template-columns:1.3fr .7fr; gap:30px; align-items:center; margin-top:34px; padding:28px 30px; background:var(--vert-f); color:#F3F1E7; border-radius:var(--r)}
+.besoins h3{color:#fff; font-size:27px; font-style:italic}
+.besoins p{margin:10px 0 0; font-size:16px}
+.besoins .act{display:flex; flex-direction:column; gap:10px; align-items:flex-start}
+.besoins .btn-p{background:#fff; color:var(--vert-f)}
+.besoins .btn-p:hover{background:var(--creme-2)}
+.besoins a.mail{color:#fff; font-size:15px}
+
+/* coffrets */
+.coffrets{padding:88px 0}
+.coffrets .wrap{display:grid; grid-template-columns:1.1fr .9fr; gap:64px; align-items:center}
+.coffrets img{width:100%; max-width:420px; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); margin-left:auto}
+.coffrets .prix15{display:inline-block; margin-top:24px; font-family:Fraunces,serif; font-size:21px; color:var(--brun); background:var(--creme-2); border:1px solid var(--lin); border-radius:999px; padding:8px 20px}
+
+/* avis */
+.avis{padding:84px 0; background:var(--creme-2); border-top:1px solid var(--lin); border-bottom:1px solid var(--lin)}
+.avis .grid{display:grid; grid-template-columns:.7fr 1.3fr; gap:50px; align-items:start}
+.note{font-family:Fraunces,serif; font-size:88px; line-height:1; color:var(--encre)}
+.note small{font-size:30px; color:var(--encre-3)}
+.etoiles{color:#D79B2B; letter-spacing:.15em; font-size:19px; margin-top:8px}
+.avis .src{font-size:14.5px; color:var(--encre-2); margin-top:8px}
+.quotes{display:grid; gap:16px}
+.q{margin:0; background:var(--creme); border:1px solid var(--lin); border-radius:var(--r); padding:22px 26px}
+.q p{margin:0; font-family:Fraunces,serif; font-size:21px; line-height:1.35}
+.q cite{display:block; margin-top:10px; font-style:normal; font-size:14px; color:var(--encre-3)}
+
+/* horaires et acces */
+.venir{padding:88px 0}
+.venir .two{display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start}
+.hgrid{margin-top:26px; border-top:1px solid var(--lin)}
+.hgrid div{display:flex; justify-content:space-between; gap:16px; padding:12px 2px; font-size:16px; border-bottom:1px solid var(--lin)}
+.hgrid .j{font-weight:600}
+.hgrid .h{color:var(--encre-2); font-variant-numeric:tabular-nums; text-align:right}
+.hgrid .off .h{color:var(--encre-3)}
+.hnote{margin:14px 0 0; font-size:14px; color:var(--encre-3)}
+.contact{display:grid; gap:4px; margin-top:4px}
+.contact .lbl{font-size:12px; font-weight:600; letter-spacing:.2em; text-transform:uppercase; color:var(--vert); margin:18px 0 2px}
+.contact .lbl:first-child{margin-top:0}
+.contact p,.contact a{margin:0; font-size:17px; color:var(--encre-2); text-decoration:none}
+.contact a:hover{color:var(--vert-f)}
+.contact a.go{color:var(--vert-f); font-weight:600}
+.socials{display:flex; gap:10px; flex-wrap:wrap; margin-top:6px}
+.socials a{border:1px solid var(--lin); border-radius:999px; padding:7px 16px; font-size:14px}
+.devanture{margin:40px 0 0}
+.devanture img{width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:var(--r)}
+.devanture figcaption{margin-top:10px; font-size:14px; color:var(--encre-3)}
+
+/* pied de page */
+footer{background:var(--encre); color:#A9A49A; padding:46px 0 64px; font-size:14.5px}
+footer .wrap{display:flex; gap:30px; flex-wrap:wrap; justify-content:space-between; align-items:flex-start}
+footer a{color:#DCD8CE}
+footer .fb b{display:block; font-family:Fraunces,serif; font-weight:500; font-size:24px; color:#F7F0E6; margin-bottom:6px}
+footer .legal{max-width:30em; text-align:right}
+
+/* a confirmer */
+.aconf{display:inline-block; margin-left:7px; font-family:"Instrument Sans",sans-serif; font-style:normal; font-size:10.5px; font-weight:700; letter-spacing:.09em; text-transform:uppercase; background:#FFF1CE; color:#8A5A00; border:1px solid #F0D68E; border-radius:5px; padding:2px 6px; vertical-align:middle; line-height:1.5; white-space:nowrap}
+
+/* badge demo */
+.demo{position:fixed; right:16px; bottom:16px; z-index:90; display:inline-flex; align-items:center; gap:8px; background:#fff; color:var(--encre); border:1px solid var(--lin); border-radius:999px; padding:9px 15px; font-size:12.5px; font-weight:700; letter-spacing:.07em; text-decoration:none; box-shadow:0 8px 22px rgba(47,45,42,.18)}
+.demo i{width:8px; height:8px; border-radius:50%; background:var(--terre); display:inline-block}
+
+@media (max-width:980px){
+  .hero .wrap,.bienvenue .wrap,.coffrets .wrap,.venir .two,.avis .grid,.escales .head{grid-template-columns:1fr; gap:40px}
+  .heroimg{margin:0 auto 0 0; max-width:420px}
+  .bienvenue img,.coffrets img{max-width:520px; margin:0}
+  .escales .head img{display:none}
+  .cards,.formules{grid-template-columns:1fr}
+  .besoins{grid-template-columns:1fr}
+  footer .legal{text-align:left}
+}
+@media (max-width:760px){
+  .top nav{display:none}
+  .top .wrap{justify-content:space-between}
+}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .hero{padding:40px 0 56px}
+  .heroimg::before{inset:14px -12px -14px 14px}
+  .bienvenue,.escales,.plateaux,.coffrets,.avis,.venir{padding:58px 0}
+  .photos3{grid-template-columns:1fr 1fr; gap:10px}
+  .photos3 figure:last-child{grid-column:1 / -1}
+  .photos3 figure:last-child img{aspect-ratio:16/10}
+  .note{font-size:72px}
+  .duo p{font-size:20px}
+  .top .tel{padding:9px 14px; font-size:13.5px}
+  .brand b{font-size:22px}
+  .eyebrow{letter-spacing:.16em; font-size:11.5px}
+  .eyebrow::after{display:none}
+  .demo{right:10px; bottom:10px; padding:8px 12px; font-size:11.5px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><b>Fines Gueules</b><small>Épicerie fine</small></a>
+    <nav>
+      <a href="#boutique">La boutique</a>
+      <a href="#escales">Les produits</a>
+      <a href="#plateaux">Les plateaux</a>
+      <a href="#coffrets">Les coffrets</a>
+      <a href="#venir">Horaires</a>
+    </nav>
+    <a class="tel" href="tel:+33679141169">06 79 14 11 69</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Épicerie fine · Charleville-Mézières</p>
+      <h1>L'adresse des <em>saveurs choisies.</em></h1>
+      <p class="lede">Des produits d'exception et artisanaux, des artisans français sélectionnés avec soin, et des plateaux apéritifs à emporter. Au 10 rue Pierre Gillet, au cœur de Charleville-Mézières.</p>
+      <div class="btns">
+        <a class="btn btn-p" href="#plateaux">Commander un plateau</a>
+        <a class="btn btn-s" href="#venir">Venir à la boutique</a>
+      </div>
+      <div class="chips">
+        <span class="chip"><b>4,9 / 5</b> · 9 avis Google</span>
+        <span class="chip">Ouvert du <b>mardi au samedi</b></span>
+        <span class="chip">Plateaux sur commande, <b>24 h</b> à l'avance</span>
+      </div>
+    </div>
+    <div class="heroimg">
+      <img src="boutique-mur-vert.jpg" width="1200" height="1600" alt="L'intérieur de la boutique : mur vert sauge, étagères garnies de bocaux et de paquets, table ronde en bois et suspensions en osier">
+    </div>
+  </div>
+</section>
+
+<section class="bienvenue" id="boutique">
+  <div class="wrap">
+    <img src="boutique-arches.jpg" width="1200" height="1600" loading="lazy" alt="Le fond de la boutique : niches voûtées éclairées remplies de bouteilles, carrelage ancien et table de présentation">
+    <div>
+      <p class="eyebrow">Bienvenue</p>
+      <h2 class="big">Plus qu'une épicerie, <em>une escale gourmande.</em></h2>
+      <p class="p">Nous avons imaginé ce lieu qui regroupe des produits d'exception et artisanaux. Ici, on prend le temps : le temps de goûter, de choisir et surtout de mettre en avant les artisans français sélectionnés avec soin.</p>
+      <div class="duo">
+        <p>Juliette &amp; Manon, deux Carolomacériennes amatrices de bonnes choses... Deux «&nbsp;Fines Gueules&nbsp;», quoi&nbsp;!</p>
+        <span>Juliette Courvoisier et Manon Minet, fondatrices</span>
+      </div>
+      <p class="p mission">Notre mission : mettre à l'honneur les producteurs français en proposant des produits uniques, pensés pour les palais ardennais et les amateurs de bonnes choses, d'ici ou d'ailleurs.</p>
+    </div>
+  </div>
+</section>
+
+<section class="escales" id="escales">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Nos produits d'épicerie fine</p>
+        <h2 class="big">Plus de trente maisons, <em>sélectionnées avec soin.</em></h2>
+        <p class="p" style="margin-top:18px">Du sucré, du salé, de quoi trinquer. Quelques-unes des maisons que vous trouverez en rayon.</p>
+      </div>
+      <img src="vitrine-boissons.jpg" width="1292" height="1500" loading="lazy" alt="La vitrine réfrigérée de la boutique, avec ses boissons et sa charcuterie">
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3>L'escale sucrée</h3>
+        <p class="sub">Confiseries, miels, chocolats</p>
+        <ul>
+          <li><b>Maison Miot</b>Coucougnettes, Tétons de la Reine Margot, confitures</li>
+          <li><b>Miel des Ardennes</b>Crémeux, de printemps, d'été</li>
+          <li><b>Bitecone</b>Noir, noisette, caramel beurre salé</li>
+          <li><b>Éclair de Génie</b>Tablettes de chocolat</li>
+          <li><b>Babas gourmand</b>Babas au limoncello, au cognac</li>
+          <li><b>Castaneas</b>Noisettes décortiquées, crème de marrons</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>L'escale salée</h3>
+        <p class="sub">Truffe, conserves, épices</p>
+        <ul>
+          <li><b>Balme</b>La truffe sous toutes ses formes</li>
+          <li><b>Perle des Dieux</b>Sardines millésimées, rillettes de thon</li>
+          <li><b>Picksel</b>Le sel de l'île de Ré, sous toutes ses formes</li>
+          <li><b>Château Virant</b>Huile d'olive</li>
+          <li><b>Plantin</b>Pâtes, cèpes et trompettes de la mort séchés</li>
+          <li><b>Oranessence</b>Épices sucrées et salées, poivres du monde</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>L'escale liquide</h3>
+        <p class="sub">Champagnes, kombuchas, thés, cafés</p>
+        <ul>
+          <li><b>Champagnes</b>H. Blin, Gobancé &amp; fils, Guilleminot, Lacombe d'Astier, Vranken Diamant</li>
+          <li><b>So Kombucha</b>Cassis et fleur de sureau, menthe citron vert, cerise hibiscus, gingembre yuzu</li>
+          <li><b>Sirops Lissip</b>Framboise rose pomme, fraise menthe citron, pêche verveine citron</li>
+          <li><b>Café Terramoka</b>En grains, en dosettes et en capsules</li>
+          <li><b>Archie</b>Vinaigres de cidre, nature ou au miel</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plateaux" id="plateaux">
+  <div class="wrap">
+    <p class="eyebrow">L'escale apéritive à partager</p>
+    <h2 class="big">Nos plateaux, <em>uniquement sur commande</em> 24 h à l'avance.</h2>
+    <div class="photos3">
+      <figure><img src="plateau-brunch.jpg" width="1170" height="1593" loading="lazy" alt="Un plateau brunch : viennoiseries, pain, confitures, fromage, jambon, fruits et fleurs"></figure>
+      <figure><img src="plateau-charcuterie.jpg" width="1163" height="1092" loading="lazy" alt="Un plateau rond de charcuterie, fromages, crudités, fruits et fleurs"></figure>
+      <figure><img src="plateau-fruits-fromages.jpg" width="1481" height="1500" loading="lazy" alt="Un plateau rond de fromages, raisins, fruits de la passion, agrumes et groseilles"></figure>
+    </div>
+    <p class="cap">Des plateaux préparés à la boutique.</p>
+    <h3 class="fh">Les formules</h3>
+    <div class="formules">
+      <div class="f">
+        <h3>Le Brunch</h3>
+        <p class="prix">15 €<small>par personne</small></p>
+        <p class="compo">Jambon blanc, fromage AOP sélectionné, crudités, viennoiseries, confitures, fruits et fleurs de saison. Jus de fruit en supplément.</p>
+      </div>
+      <div class="f">
+        <h3>Le Classique</h3>
+        <p class="prix">46 €<small>pour 2 à 4</small></p>
+        <p class="compo">Charcuterie ardennaise selon arrivage, fromage AOP sélectionné, crudités, fruits et fleurs de saison.<span class="aconf">composition à confirmer</span></p>
+      </div>
+      <div class="f">
+        <h3>Le Grand</h3>
+        <p class="prix">86 €<small>pour 4 à 6</small></p>
+        <p class="compo">Charcuterie ardennaise selon arrivage, fromage AOP sélectionné, crudités, fruits et fleurs de saison.</p>
+      </div>
+    </div>
+    <div class="besoins">
+      <div>
+        <h3>Vos besoins, nos solutions.</h3>
+        <p>Volume, budget et convictions alimentaires (végan, sans gluten, religieux) : nous ajustons nos services pour qu'ils vous ressemblent à 100 %.</p>
+      </div>
+      <div class="act">
+        <a class="btn btn-p" href="tel:+33679141169">Commander au 06 79 14 11 69</a>
+        <a class="mail" href="mailto:epiceriefinesgueules@gmail.com">ou par mail : epiceriefinesgueules@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="coffrets" id="coffrets">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Coffrets cadeaux</p>
+      <h2 class="big">Un coffret <em>sur mesure,</em> pour offrir.</h2>
+      <p class="p" style="margin-top:20px">Pour les professionnels comme pour les particuliers. Contactez-nous pour créer votre coffret sur mesure.</p>
+      <span class="prix15">À partir de 15 €</span>
+      <div class="btns">
+        <a class="btn btn-p" href="tel:+33679141169">Nous appeler</a>
+        <a class="btn btn-s" href="mailto:epiceriefinesgueules@gmail.com">Nous écrire</a>
+      </div>
+    </div>
+    <img src="boutique-vitrine.jpg" width="1200" height="1600" loading="lazy" alt="La boutique côté vitrine : étagères de produits, table en bois et branches d'olivier">
+  </div>
+</section>
+
+<section class="avis">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow">Ils en parlent</p>
+      <div class="note">4,9<small> / 5</small></div>
+      <div class="etoiles" aria-hidden="true">★★★★★</div>
+      <p class="src">Note moyenne sur 9 avis Google.</p>
+    </div>
+    <div class="quotes">
+      <blockquote class="q"><p>«&nbsp;Le concept qu'il manquait à Charleville-Mézières&nbsp;!&nbsp;»</p><cite>Alicia R., avis Google</cite></blockquote>
+      <blockquote class="q"><p>«&nbsp;Produits de qualité sélectionnés avec soin. Nous nous sommes régalés&nbsp;!&nbsp;»</p><cite>David M., avis Google</cite></blockquote>
+      <blockquote class="q"><p>«&nbsp;Bon accueil et des produits rares.&nbsp;»</p><cite>Yannick O., avis Google</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="venir" id="venir">
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <p class="eyebrow">Horaires &amp; accès</p>
+        <h2 class="big">Du mardi au samedi.</h2>
+        <div class="hgrid">
+          <div class="off"><span class="j">Lundi</span><span class="h">Fermé</span></div>
+          <div><span class="j">Mardi</span><span class="h">10h00 – 13h00 · 15h00 – 19h00</span></div>
+          <div><span class="j">Mercredi</span><span class="h">10h00 – 13h00 · 15h00 – 19h00</span></div>
+          <div><span class="j">Jeudi</span><span class="h">10h00 – 13h00 · 15h00 – 19h00</span></div>
+          <div><span class="j">Vendredi</span><span class="h">10h00 – 13h00 · 15h00 – 19h00</span></div>
+          <div><span class="j">Samedi</span><span class="h">10h00 – 13h00 · 15h00 – 19h00</span></div>
+          <div class="off"><span class="j">Dimanche</span><span class="h">Fermé</span></div>
+        </div>
+        <p class="hnote">Horaires de la fiche Google de la boutique.<span class="aconf">à confirmer</span></p>
+      </div>
+      <div class="contact">
+        <p class="lbl">Adresse</p>
+        <p>10 rue Pierre Gillet<br>08000 Charleville-Mézières</p>
+        <a class="go" href="https://www.google.com/maps/place/Fines+Gueules/@49.7728156,4.7222073,17z" target="_blank" rel="noopener">Itinéraire sur Google Maps →</a>
+        <p class="lbl">Téléphone</p>
+        <a href="tel:+33679141169">06 79 14 11 69</a>
+        <p class="lbl">Courriel</p>
+        <a href="mailto:epiceriefinesgueules@gmail.com">epiceriefinesgueules@gmail.com</a>
+        <p class="lbl">Nous suivre</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/epiceriefinesgueules/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/profile.php?id=61574830216255" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </div>
+    <figure class="devanture">
+      <img src="devanture.jpg" width="1600" height="1200" loading="lazy" alt="La devanture de Fines Gueules au 10 rue Pierre Gillet : façade en pierre, enseigne et grandes vitrines">
+      <figcaption>La devanture, au 10 rue Pierre Gillet.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fb">
+      <b>Fines Gueules</b>
+      <p style="margin:0">Épicerie fine · 10 rue Pierre Gillet, 08000 Charleville-Mézières<br>
+      <a href="tel:+33679141169">06 79 14 11 69</a> · <a href="mailto:epiceriefinesgueules@gmail.com">epiceriefinesgueules@gmail.com</a></p>
+    </div>
+    <div class="legal">
+      <p style="margin:0"><a href="mentions-legales.html">Mentions légales</a></p>
+      <p style="margin:6px 0 0">SARL Fines Gueules · SIREN 942 204 967</p>
+      <p style="margin:6px 0 0">Les photographies sont celles publiées par Fines Gueules sur sa fiche d'établissement Google.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="demo" href="https://kraon.netlify.app/offre" target="_blank" rel="noopener"><i></i>DÉMO KRAON</a>
+
+</body>
+</html>
